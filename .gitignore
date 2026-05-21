@@ -1,0 +1,13 @@
+# 构建输出
+build/
+.hvigor/
+.idea/
+*.iml
+
+# IDE
+.vscode/
+*.swp
+
+# 系统
+.DS_Store
+Thumbs.db

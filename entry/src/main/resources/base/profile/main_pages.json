@@ -1,0 +1,12 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/PublishPage",
+    "pages/DetailPage",
+    "pages/SearchPage",
+    "pages/ProfilePage",
+    "pages/EditPage",
+    "pages/AboutPage",
+    "pages/ImagePickerPage"
+  ]
+}
